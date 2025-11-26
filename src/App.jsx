@@ -16,7 +16,7 @@ function App() {
     const [loading,setLoading] =useState(true)
     setTimeout(()=>{
       setLoading(false)
-    },7000)
+    },4000)
   return (
     <>
      <Routes>
